@@ -3,7 +3,7 @@
 
 def even_numb(limit):
     for i in range(2,limit+1,2):
-        #print(i) #or we can use "return i"
+        print(i) #or we can use "return i"
         
         yield i #yield is used to produce a series of values over time, pausing after each one until the next value is requested.
         
