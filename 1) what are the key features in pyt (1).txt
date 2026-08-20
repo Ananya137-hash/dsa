@@ -1,0 +1,205 @@
+1) what are the key features in python
+
+
+
+2) what is list....(also check the whole video)
+3) what is dictionary...(also check the whole video)
+4) what is set....(also check the whole video)
+5) what is tuple...(also check the whole video)
+6) what are the inbuilt data structure present in python....
+7) what is list slicing give example... 
+8) check all the list slicing that are present in video....
+9) what is the difference between deep copy and sallow copy....(present in dictionary video)
+10) what is the difference btw args and kwargs ( check w3school funtion chapater)
+11) differnce between all inbuilt data structure
+12) which one is immutable whichone is ordered which is unordered(you can take reffrence from w3school)
+13) what is  class object 
+14) how to create a class method 
+15) what is the differnce between method and function
+16) how to create an object of a class 
+17) what is use of pass...
+not too mutch important but can be asked 
+18) function copy clousre and decorator (video 56)
+19) file handling 
+20) error handling 
+21) what is dataframe 
+22) what is series 
+23) for the above two qns check video number 238 239 most important for assignment and work 
+24) what is magic method 
+25) what is the differnce between is and == 
+just go thow the above qns or some video 
+26) What is the difference between a module and a package
+
+
+
+--------------------------------------------------now coding------------------------------  
+
+
+
+
+Coding Exercise 21: Sum of List Elements
+Start
+Coding Exercise 22: Largest Element in a List
+Start
+Coding Exercise 23: Remove Duplicate in a List
+Start
+Coding Exercise 24: Check if all elements in a list are Unique
+Start
+Coding Exercise 25: Program to Reverse a List
+Start
+Coding Exercise 26: Count Number of Odd and Even Elements in a List
+Start
+Coding Exercise 27: Maximum difference between two consecutive elements in a list.
+Start
+Coding Exercise 28: Merge two Sorted List
+Start
+Coding Exercise 29: Rotate a List
+Start
+Coding Exercise 30: Merge 2 List into Dictionary
+Start
+Coding Exercise 31: Merge Multiple Dictionaries
+Start
+Coding Exercise 32: Words Frequency in a Sentence
+Start
+Coding Exercise 33: Palindromic Tuple
+Start
+Coding Exercise 34: Merge Dictionaries with Common Keys
+Start
+Coding Exercise 35: Check if List is Subset of another List
+Start
+Coding Exercise 43: Reverse a string
+Start
+Coding Exercise 44: Count Vowels in a string
+Start
+Coding Exercise 45: Check for same strings
+Start
+Coding Exercise 46: Check Palindrome
+Start
+Coding Exercise 47: Count words in a string
+Start
+Coding Exercise 48: Remove Duplicates in a string
+Start
+Coding Exercise 49: Count consonants in a string
+Start
+Coding Exercise 50: Check for anagrams
+Start
+Coding Exercise 51: Check Subsequence
+Start
+Coding Exercise 52: Check for Substring
+Start
+Coding Exercise 53: Length of the Longest Word
+Start
+Coding Exercise 63: Maximum Element in a List.
+Start
+Coding Exercise 64: Sum of Elements in a List
+Start
+Coding Exercise 65: Palindrome List
+Start
+Coding Exercise 66: Reverse a List
+Start
+Coding Exercise 67: Rotate List
+Start
+Coding Exercise 68: Plus One in the Number
+Start
+Coding Exercise 69: Missing Number
+Start
+Coding Exercise 70: Is Array Sorted?
+Start
+Coding Exercise 71: Move Zeroes
+Start
+Coding Exercise 72: Intersection of two Lists
+Start
+Coding Exercise 73: Max Consecutive Ones
+Start
+Coding Exercise 74: Maximum Subarray Sum
+
+Count characters of a string...… (*******)
+Remove duplicate which is not repeated in a string...….(************)
+[1,2,3
+2,3,4
+3,4,5] output [ [6],[9],[12]]  (**********)
+Angram (************)
+Reverse  a string by word (************)
+Palindrome check 
+Count vowels  consonants (****************)
+Input-> shneha polley (****************)
+Output->shnEhA pOllEy
+ 
+Find the second largest number in a list(******)
+Merge two sorted lists into one sorted list(***********)
+Print Fibonacci series with recursion without recursion (**********) 
+
+Input-> {
+                'name' : [ 'suraj','samma','sohan'],
+'age': [24,23,23]
+'address': [Bagnan,panskura,kolkata]
+Output -> [ { name : suraj ,age: 24, address:Bagnan}
+Baki gulo eii vabei asbe to list er modhye (*********************************************************)
+
+
+Find the Kth largest/smallest element in a list
+
+Remove all occurrences of an element from a list
+
+Flatten a nested list
+
+python
+Copy
+Edit
+[[1, 2], [3, 4]] → [1, 2, 3, 4]
+Find all pairs in list with a given sum
+
+python
+Copy
+Edit
+[2, 4, 3, 5, 6], target = 7 → (2, 5), (4, 3)
+Find the frequency of each element (without collections)
+
+Sort a list of tuples by the second value
+
+python
+Copy
+Edit
+[(1, 2), (3, 1), (5, 0)] → [(5, 0), (3, 1), (1, 2)]
+
+
+Find the first non-repeating character in a string
+
+Compress a string using run-length encoding
+
+aaabbc → a3b2c1
+
+Check if a string has all unique characters (without using set)
+
+Group anagrams from a list
+
+python
+Copy
+Edit
+["eat", "tea", "tan", "ate", "nat", "bat"]
+→ [["eat","tea","ate"],["tan","nat"],["bat"]]
+Check if two strings are rotations of each other
+
+python
+Copy
+Edit
+"abcde", "cdeab" → Yes
+
+Invert a dictionary (swap keys and values)
+
+Find common elements between two dictionaries
+
+Check if two dictionaries are equal
+
+Find keys with maximum values in a dictionary
+
+Convert list of tuples to dictionary
+
+
+
+itna bhi hard nahi de sakte niche wala 
+
+
+Palindrome Check using Recursion
+First Index of an Element using Recursion
+Number of Digits using Recursion

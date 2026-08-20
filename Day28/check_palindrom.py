@@ -20,14 +20,7 @@ def checkPalindrome(str,left,right):
                             
               return checkPalindrome(str,left+1,right-1)
 
-              
-
-
-
-
-
-
-
+ 
 
 str="NITIN"
 left=0
